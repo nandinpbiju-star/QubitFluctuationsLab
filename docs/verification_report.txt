@@ -1,0 +1,160 @@
+QUANTUM FLUCTUATION LAB - VERIFICATION REPORT
+Generated: 2026-12-11 06:09:43   mode: full (deep)
+====================================================================================================
+STATUS  AREA                   CHECK                                                             
+----------------------------------------------------------------------------------------------------
+PASS    Single mode            Thermal occupation vs partition sum
+                                 expected: 45 case(s) agree (tolerance 1e-09)
+                                 found:    worst deviation 1.11e-16
+PASS    Single mode            Covariance vs symplectic construction
+                                 expected: 45 case(s) agree (tolerance 1e-09)
+                                 found:    worst deviation 7.11e-15
+PASS    Single mode            det V = (n + 1/2)^2 (symplectic invariant)
+                                 expected: 45 case(s) agree (tolerance 1e-09)
+                                 found:    worst deviation 1.24e-13
+PASS    Single mode            Principal variances = (n + 1/2) e^(+-2r)
+                                 expected: 45 case(s) agree (tolerance 1e-09)
+                                 found:    worst deviation 7.11e-15
+PASS    Single mode            Uncertainty principle: V + i*Omega/2 >= 0
+                                 expected: 45 case(s) agree (smallest eigenvalue 0)
+                                 found:    worst deviation 0.00e+00
+PASS    Single mode            Plotted outline is the 1-sigma contour (x^T V^-1 x = 1)
+                                 expected: 45 case(s) agree (tolerance 1e-09)
+                                 found:    worst deviation 5.86e-14
+PASS    Single mode            'Below vacuum' flag
+                                 expected: 45 case(s) agree
+                                 found:    worst deviation 0.00e+00
+PASS    Single mode            Vacuum covariance is I/2
+                                 expected: 3 case(s) agree (tolerance 1e-12)
+                                 found:    worst deviation 5.55e-17
+PASS    Single mode            Headline state type
+                                 expected: 45 case(s) agree
+                                 found:    worst deviation 0.00e+00
+PASS    Single mode            Squeezed vacuum variances vs Fock-space state
+                                 expected: 3 case(s) agree (tolerance 1e-06)
+                                 found:    worst deviation 8.88e-15
+PASS    Entangled modes        Two-mode covariance vs symplectic construction
+                                 expected: 80 case(s) agree (tolerance 1e-09)
+                                 found:    worst deviation 3.55e-15
+PASS    Entangled modes        Two-mode state is physical: V + i*Omega/2 >= 0
+                                 expected: 80 case(s) agree (smallest eigenvalue 0)
+                                 found:    worst deviation 0.00e+00
+PASS    Entangled modes        Smallest partially-transposed symplectic eigenvalue
+                                 expected: 80 case(s) agree (tolerance 1e-09)
+                                 found:    worst deviation 2.96e-15
+PASS    Entangled modes        Entanglement verdict vs analytic PPT criterion
+                                 expected: 86 case(s) agree
+                                 found:    worst deviation 0.00e+00
+PASS    Entangled modes        EPR variance Var(X1-X2)+Var(P1+P2)
+                                 expected: 80 case(s) agree (tolerance 1e-09)
+                                 found:    worst deviation 9.71e-15
+PASS    Entangled modes        Duan (EPR < 2) agrees with PPT verdict
+                                 expected: 86 case(s) agree
+                                 found:    worst deviation 0.00e+00
+PASS    Entangled modes        Logarithmic negativity = max(0, 2r - ln(2n+1))
+                                 expected: 80 case(s) agree (tolerance 1e-09)
+                                 found:    worst deviation 2.98e-14
+PASS    Entangled modes        Ring map is a valid correlation matrix (symmetric, unit diagonal, PSD)
+                                 expected: 80 case(s) agree (smallest eigenvalue 1)
+                                 found:    worst deviation 0.00e+00
+PASS    Entangled modes        Ring strength = max(0, 1 - 2 nu-) (or its PSD cap)
+                                 expected: 80 case(s) agree (tolerance 1e-09)
+                                 found:    worst deviation 6.00e-15
+PASS    Entangled modes        Two-mode covariance vs Fock-space two-mode squeezed vacuum
+                                 expected: 3 case(s) agree (tolerance 1e-06)
+                                 found:    worst deviation 4.44e-15
+PASS    Qubit register         State vector vs kron-built reference
+                                 expected: 24 case(s) agree (tolerance 1e-12)
+                                 found:    worst deviation 0.00e+00
+PASS    Qubit register         Normalisation sum |amp|^2 = 1
+                                 expected: 24 case(s) agree (tolerance 1e-12)
+                                 found:    worst deviation 2.22e-16
+PASS    Qubit register         Measurement labels shown (bit order)
+                                 expected: 24 case(s) agree
+                                 found:    worst deviation 0.00e+00
+PASS    Qubit register         First-qubit entropy vs Schmidt/SVD
+                                 expected: 24 case(s) agree (tolerance 1e-12)
+                                 found:    worst deviation 3.20e-16
+PASS    Qubit register         First-qubit entropy vs analytic value
+                                 expected: 24 case(s) agree (tolerance 1e-14)
+                                 found:    worst deviation 3.20e-16
+PASS    Qubit register         First-qubit purity = sum of Schmidt weights^2
+                                 expected: 24 case(s) agree (tolerance 1e-12)
+                                 found:    worst deviation 4.44e-16
+PASS    Qubit register         Reduced state vs tensor partial trace
+                                 expected: 24 case(s) agree (tolerance 1e-12)
+                                 found:    worst deviation 0.00e+00
+PASS    Qubit register         Reduced state is Hermitian with unit trace
+                                 expected: 24 case(s) agree
+                                 found:    worst deviation 0.00e+00
+PASS    Information encoding   Read-out (X) variances of both symbols
+                                 expected: 27 case(s) agree (tolerance 1e-12)
+                                 found:    worst deviation 0.00e+00
+PASS    Information encoding   Separation score = a^2 / [2 (var0 + var1)]
+                                 expected: 27 case(s) agree (tolerance 1e-12)
+                                 found:    worst deviation 0.00e+00
+PASS    Information encoding   Separation verdict (easy / partial / hard)
+                                 expected: 27 case(s) agree
+                                 found:    worst deviation 0.00e+00
+PASS    Information encoding   Decoding error vs closed form (erf)
+                                 expected: 27 case(s) agree (tolerance 2e-05)
+                                 found:    worst deviation 2.59e-08
+PASS    Information encoding   More squeezing never hurts decoding
+                                 expected: 27 case(s) agree
+                                 found:    worst deviation 0.00e+00
+PASS    Information encoding   More displacement never hurts decoding
+                                 expected: 27 case(s) agree
+                                 found:    worst deviation 0.00e+00
+PASS    Information encoding   More added noise never helps decoding
+                                 expected: 27 case(s) agree
+                                 found:    worst deviation 0.00e+00
+PASS    Information encoding   Decoding error within [0, 0.5]
+                                 expected: 27 case(s) agree
+                                 found:    worst deviation 0.00e+00
+PASS    Information encoding   Decoding error vs Monte Carlo (400k samples)
+                                 expected: 3 case(s) agree (tolerance 0.004)
+                                 found:    worst deviation 3.42e-04
+PASS    CV teleportation       Fidelity vs Gaussian overlap 1/sqrt(det(V_out + V_vac))
+                                 expected: 12 case(s) agree (tolerance 1e-12)
+                                 found:    worst deviation 1.11e-16
+PASS    CV teleportation       0 < F <= 1
+                                 expected: 12 case(s) agree
+                                 found:    worst deviation 0.00e+00
+PASS    CV teleportation       Beats-classical verdict (F > 0.5)
+                                 expected: 12 case(s) agree
+                                 found:    worst deviation 0.00e+00
+PASS    CV teleportation       More squeezing never lowers F
+                                 expected: 12 case(s) agree
+                                 found:    worst deviation 0.00e+00
+PASS    CV teleportation       More excess noise never raises F
+                                 expected: 12 case(s) agree
+                                 found:    worst deviation 0.00e+00
+PASS    CV teleportation       No entanglement, no noise: F = 0.5 (classical limit)
+                                 expected: 1 case(s) agree (tolerance 1e-12)
+                                 found:    worst deviation 0.00e+00
+PASS    CV teleportation       Fidelity vs Monte Carlo of the protocol (400k)
+                                 expected: 4 case(s) agree (tolerance 0.01)
+                                 found:    worst deviation 1.13e-03
+PASS    CV teleportation       Unity gain: output mean equals input displacement
+                                 expected: 4 case(s) agree (tolerance 0.01)
+                                 found:    worst deviation 3.51e-03
+PASS    Qubit teleportation    Fidelity vs Pauli-channel average over random states
+                                 expected: 5 case(s) agree (tolerance 1e-10)
+                                 found:    worst deviation 0.00e+00
+PASS    Qubit teleportation    Fidelity is the same for every input state
+                                 expected: 5 case(s) agree (tolerance 1e-10)
+                                 found:    worst deviation 1.33e-15
+PASS    Qubit teleportation    Beats-classical verdict (F > 2/3)
+                                 expected: 5 case(s) agree
+                                 found:    worst deviation 0.00e+00
+PASS    Qubit teleportation    Verdict agrees with p < 2/3
+                                 expected: 5 case(s) agree
+                                 found:    worst deviation 0.00e+00
+PASS    Qubit teleportation    Noiseless 3-qubit circuit: F = 1 for all 4 outcomes
+                                 expected: 2 case(s) agree (tolerance 1e-12)
+                                 found:    worst deviation 6.66e-16
+PASS    Qubit teleportation    Each circuit outcome has probability 1/4
+                                 expected: 2 case(s) agree (tolerance 1e-12)
+                                 found:    worst deviation 2.22e-16
+====================================================================================================
+Verifier: 51/51 independent checks passed ✔
